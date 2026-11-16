@@ -32,8 +32,9 @@ export const locales = {
         },
         hero: {
             kicker: "Local AI for freelancers and solo contractors",
-            titleLine1: "Your receipts, your computer,",
-            titleLine2: "your software.",
+            titleLine1: "Your receipts,",
+            titleLine2: "your computer,",
+            titleLine3: "your software.",
             pitch: "Your own AI, running on your own computer. It's a small model built for one job: reading the vendor, date and total on your receipts and documents. That's why it needs no cloud, and why you only pay for it once.",
             proCta: "Pro: pay once",
             microDesktop: "The free version stays free. It isn't a trial, and you don't need an email or a card. Up to 15 receipts a month.",
@@ -237,7 +238,7 @@ export const locales = {
             micro: "No account needed. Upgrade to Pro whenever you want."
         },
         footer: {
-            madeIn: "Fait au Québec par un travailleur autonome, pour les travailleurs autonomes.",
+            madeIn: "Conçu au Québec par un travailleur autonome, pour les travailleurs autonomes.",
             madeInLang: "fr",
             noPopup: "No popup. No newsletter. You're welcome.",
             linksLabel: "Footer",
@@ -249,7 +250,7 @@ export const locales = {
         skip: "Aller au contenu",
         founderBar: {
             label: "Prix fondateur :",
-            text: "Pro coûte 149 $ CA, une seule fois, pour les 100 premiers acheteurs."
+            text: "Pro est à 149 $ CA (paiement unique) pour les 100 premiers acheteurs."
         },
         nav: {
             label: "Principal",
@@ -274,158 +275,159 @@ export const locales = {
         },
         hero: {
             kicker: "IA locale pour les pigistes et les travailleurs autonomes",
-            titleLine1: "Vos reçus, votre ordi,",
-            titleLine2: "votre logiciel.",
-            pitch: "Votre propre IA, qui roule sur votre propre ordi. C'est un petit modèle conçu pour une seule tâche : lire le fournisseur, la date et le total sur vos reçus et vos documents. C'est pour ça qu'il n'a pas besoin du nuage, et que vous le payez une seule fois.",
-            proCta: "Pro : un seul paiement",
-            microDesktop: "La version gratuite reste gratuite. Ce n'est pas un essai, et vous n'avez besoin ni de courriel ni de carte. Jusqu'à 15 reçus par mois.",
+            titleLine1: "Vos reçus,",
+            titleLine2: "votre ordinateur,",
+            titleLine3: "votre logiciel.",
+            pitch: "Votre propre IA, directement sur votre ordinateur. C'est un petit modèle conçu pour une seule tâche : extraire le fournisseur, la date et le total de vos reçus et documents. C'est pourquoi il fonctionne sans le nuage et se paie une seule fois.",
+            proCta: "Pro : paiement unique",
+            microDesktop: "La version gratuite l'est pour vrai. Ce n'est pas un essai, et nous ne demandons ni courriel ni carte de crédit. Jusqu'à 15 reçus par mois.",
             microPhone: "Aucun compte à créer.",
-            runsOn: "Fonctionne sur",
+            runsOn: "Compatible avec :",
             trustLabel: "Ce dont vous n'avez pas besoin",
-            trust: ["Aucun abonnement", "Aucun compte", "Rien n'est téléversé"],
+            trust: ["Aucun abonnement", "Aucun compte requis", "Aucun fichier envoyé dans le nuage"],
             peekAlt: "Écran des lots d'OCR Receipt",
             sealTitle: "IA locale",
-            sealText: "Roule sur votre ordi",
-            aiTitle: "L'IA roule sur votre ordi, pas dans le nuage de quelqu'un d'autre",
+            sealText: "Fonctionne sur votre ordinateur",
+            aiTitle: "L'IA fonctionne sur votre ordinateur, pas sur des serveurs tiers",
             ai: [
-                { title: "Sur votre machine", body: "Vos reçus sont lus directement sur votre ordinateur. Rien n'est téléversé, jamais." },
-                { title: "Petite et spécialisée", body: "Un modèle compact entraîné pour une seule tâche : extraire le fournisseur, la date et le total de vos reçus et documents." },
-                { title: "Fonctionne hors ligne", body: "Pas besoin d'Internet pour lire vos reçus. Vos fichiers ne quittent jamais votre disque." }
+                { title: "Sur votre machine", body: "Vos reçus sont analysés directement sur votre ordinateur. Rien n'est envoyé en ligne, jamais." },
+                { title: "Compacte et spécialisée", body: "Un modèle léger entraîné pour une seule tâche : extraire le fournisseur, la date et le total de vos reçus et documents." },
+                { title: "100 % hors ligne", body: "Pas besoin d'Internet pour traiter vos reçus. Vos fichiers ne quittent jamais votre disque dur." }
             ],
-            confession: "À un moment donné, je payais une demi-douzaine d'applis, jusqu'à 100 $ par mois, juste pour faire rouler mon entreprise. C'est avec cette appli-là que je m'en suis sorti. — Martin",
+            confession: "« À un moment donné, je payais une demi-douzaine d'applications — jusqu'à 100 $ par mois — juste pour faire rouler mon entreprise. C'est en créant cet outil que j'ai mis fin à tout ça. » — Martin",
             receipt: {
                 header: "Relevé de carte",
                 example: "Exemple",
                 lines: [
                     ["APPLI DE NUMÉRISATION", "12,00 $/mois"],
-                    ["MODULE DÉPENSES", "9,00 $/mois"],
+                    ["MODULE DE DÉPENSES", "9,00 $/mois"],
                     ["STOCKAGE INFONUAGIQUE", "4,99 $/mois"],
-                    ["« AJUSTEMENT DE PRIX »", "+3,00 $/mois"]
+                    ["« AJUSTEMENT TARIFAIRE »", "+3,00 $/mois"]
                 ],
                 proName: "OCR RECEIPT PRO",
                 proAmount: "199,00 $",
                 nextCharge: "PROCHAIN PRÉLÈVEMENT",
                 never: "JAMAIS",
                 cancelled: "ANNULÉ",
-                paidOnce: "PAYÉ UNE FOIS",
-                caption: "Un exemple de relevé de carte : quatre abonnements mensuels rayés et estampillés « annulé », et OCR Receipt Pro payé une seule fois à 199 $, avec « jamais » comme prochain prélèvement."
+                paidOnce: "PAYÉ UNE SEULE FOIS",
+                caption: "Exemple de relevé de carte de crédit : quatre abonnements mensuels rayés avec la mention « annulé », et OCR Receipt Pro payé une seule fois à 199 $, avec « jamais » comme prochain prélèvement."
             }
         },
         tour: {
             title: "Vous déposez vos reçus. Vous obtenez un fichier prêt pour votre comptable.",
-            sub: "Quand vous êtes toute l'entreprise, les impôts ne devraient pas vous prendre la fin de semaine au complet.",
-            more: "Pas seulement des reçus : factures, relevés bancaires, soumissions, documents fiscaux et cartes d'affaires sont lus, renommés et classés de la même façon.",
+            sub: "Quand on porte tous les chapeaux dans son entreprise, la comptabilité ne devrait pas gruger toute la fin de semaine.",
+            more: "Pas seulement pour les reçus : factures, relevés bancaires, soumissions, documents fiscaux et cartes professionnelles sont lus, renommés et classés de la même façon.",
             tablistLabel: "Étapes de la visite",
             stepPrefix: "Étape {n} :",
-            note: "Vraies captures d'écran de l'application, avec des reçus d'exemple.",
+            note: "Vraies captures d'écran de l'application avec des reçus fictifs.",
             steps: [
                 {
                     kicker: "ÉTAPE 1 · DÉPOSER",
                     title: "Déposez un dossier complet",
-                    body: "Glissez vos PDF ou vos photos. Ils sont mis en file et lus un après l'autre.",
-                    caption: "Lots : cinq factures en file, numérisées sur votre machine.",
+                    body: "Glissez-déposez vos PDF ou vos photos. Ils sont mis en file d'attente et traités l'un après l'autre.",
+                    caption: "Traitement par lots : cinq factures en file d'attente, analysées localement sur votre machine.",
                     alt: "Écran des lots : cinq reçus lus et prêts à renommer, avec fournisseur, date, total et nouveau nom de fichier"
                 },
                 {
                     kicker: "ÉTAPE 2 · VÉRIFIER",
-                    title: "Vérifiez ce que l'IA a lu",
-                    body: "Le reçu est à gauche, et ce que l'appli a lu est à droite : fournisseur, date, total et catégorie. Un clic suffit pour corriger.",
+                    title: "Vérifiez les données extraites",
+                    body: "Le reçu s'affiche à gauche, les données extraites à droite : fournisseur, date, total et catégorie. Un clic suffit pour corriger un détail.",
                     caption: "PDF unique : charger, numériser, extraire, renommer, archiver.",
                     alt: "Écran PDF unique : une facture Gordon Food Service à gauche, le fournisseur, la date et le total lus par l'application à droite"
                 },
                 {
                     kicker: "ÉTAPE 3 · CLASSER",
                     title: "Retrouvez tout facilement",
-                    body: "Chaque reçu est renommé et classé dans le dossier de votre choix. Cherchez par fournisseur, projet ou catégorie.",
+                    body: "Chaque reçu est renommé et classé automatiquement dans le dossier de votre choix. Recherchez par fournisseur, projet ou catégorie.",
                     caption: "Bibliothèque : vos archives, sur votre propre disque.",
                     alt: "Écran Bibliothèque : une recherche « home » trouve le reçu Home Depot parmi dix reçus archivés"
                 },
                 {
                     kicker: "EN UN COUP D'ŒIL",
                     title: "Voyez ce qui reste à faire",
-                    body: "Combien de reçus sont traités, lesquels sont à vérifier, et si le lecteur est prêt.",
+                    body: "Voyez combien de reçus sont traités, lesquels demandent une vérification, et si le moteur de lecture est prêt.",
                     caption: "Tableau de bord : totaux, file d'attente et état du numériseur.",
                     alt: "Écran Tableau de bord : total des reçus, file de validation et état de l'OCR en un coup d'œil"
                 }
             ]
         },
         calc: {
-            kicker: "Ce que coûtent les abonnements",
-            title: "Arrêtez de payer des abonnements qui engraissent les géants de la techno.",
-            intro: "Choisissez à peu près ce que vous payez en ce moment pour un logiciel de reçus, et combien de temps vous comptez rester à votre compte.",
-            monthlyLegend: "Vous payez par mois",
-            yearsLegend: "Pendant combien de temps",
+            kicker: "Le vrai coût des abonnements",
+            title: "Arrêtez de payer des loyers mensuels qui engraissent les géants de la techno.",
+            intro: "Estimez ce que vous coûte actuellement votre logiciel de gestion de reçus et le nombre d'années où vous comptez rester à votre compte.",
+            monthlyLegend: "Coût mensuel actuel",
+            yearsLegend: "Durée prévue",
             perMonthSr: "CA par mois",
             year: "1 an",
             years: "{n} ans",
-            footnote: "Montants en dollars canadiens, avant taxes. Les prix mensuels sont des exemples.",
+            footnote: "Montants en dollars canadiens, avant taxes. Les tarifs mensuels sont présentés à titre d'exemple.",
             rentingFor: "Louer un logiciel de reçus pendant {years}",
             subscription: "Abonnement",
             pro: "OCR Receipt Pro",
-            keepBefore: "Vous gardez ",
-            keepAfter: ". Pro est rentabilisé au mois {month}.",
-            cheaper: "Sur une courte période, louer coûte moins cher. Pro est rentabilisé au mois {month}; chaque mois suivant est à vous.",
-            keepPlain: "Vous gardez {amount}. Pro est rentabilisé au mois {month}.",
-            free: "Ou gardez la version gratuite, sans rien payer.",
+            keepBefore: "Vous économisez ",
+            keepAfter: ". Pro est rentabilisé dès le {month}e mois.",
+            cheaper: "Sur une courte période, louer coûte moins cher. Pro est rentabilisé dès le {month}e mois; chaque mois suivant est à vous.",
+            keepPlain: "Vous économisez {amount}. Pro est rentabilisé dès le {month}e mois.",
+            free: "Ou restez sur la version gratuite, sans débourser un sou.",
             live: "Location pendant {years} : {total} CA. Pro : {pro}, une seule fois. {verdict}"
         },
         founder: {
             photoLabel: "Photo à venir : Martin à son bureau, à la maison",
             photoPlaceholder: "[YOUR PHOTO]",
             stats: "1 développeur · 0 investisseur · 0 abonnement",
-            kicker: "Un mot de celui qui l'a fait",
-            title: "Pourquoi il n'y a pas de frais mensuels",
+            kicker: "Un mot du créateur",
+            title: "Pourquoi il n'y a aucuns frais mensuels",
             paragraphs: [
-                "J'ai une entreprise d'une personne. Un jour, j'ai additionné toutes les applis qui me facturaient chaque mois, et le total était difficile à justifier.",
-                "Alors j'ai créé l'outil de reçus que je voulais. Il fait une chose et la fait bien, il fonctionne sur mon ordi, et je l'ai payé une fois. Vous avez droit à la même entente.",
-                "Aucun investisseur ne me pousse à monter les prix chaque année. Vos reçus restent dans un dossier sur votre propre disque, et si j'arrête un jour de travailler sur OCR Receipt, la copie que vous avez achetée continue de fonctionner."
+                "Je suis à la tête d'une entreprise d'une seule personne. Un jour, j'ai additionné toutes les applications qui me facturaient chaque mois, et le total n'avait plus aucun sens.",
+                "J'ai donc bâti l'outil de gestion de reçus que j'aurais aimé acheter. Il fait une seule chose et la fait bien, il tourne sur mon ordinateur, et il ne se paie qu'une fois. Je vous offre exactement la même formule.",
+                "Aucun investisseur ne me met de pression pour hausser les tarifs chaque année. Vos reçus restent dans un dossier sur votre propre disque dur — et même si je devais un jour cesser le développement d'OCR Receipt, votre copie continuera de fonctionner indéfiniment."
             ],
             signature: "Martin Fournier, créateur d'OCR Receipt, Québec",
             supportStrong: "Pas d'équipe de vente.",
-            supportText: " Quand vous écrivez, c'est moi qui réponds. Je m'occupe des ventes, du développement et du soutien."
+            supportText: " Quand vous m'écrivez, c'est moi qui vous réponds. Je m'occupe du développement, du soutien technique et du reste."
         },
         pricing: {
             title: "Deux forfaits. Aucun abonnement.",
-            intro: "Sur cinq ans, un abonnement à une appli de reçus coûte habituellement de 1 176 $ à 2 201 $ CA. Voici le prix d'OCR Receipt.",
+            intro: "Sur cinq ans, un abonnement à une application de reçus coûte habituellement entre 1 176 $ et 2 201 $ CA. Voici les tarifs d'OCR Receipt.",
             compareLabel: "Comparer :",
             free: {
                 name: "Gratuit",
                 price: "0 $",
-                tagline: "Gratuit pour de bon. Ce n'est pas un essai.",
-                features: ["15 reçus par mois", "IA locale, fonctionne hors ligne", "Export CSV"],
+                tagline: "Gratuit pour de bon. Ce n'est pas une version d'essai.",
+                features: ["15 reçus par mois", "IA locale, fonctionne hors ligne", "Exportation CSV"],
                 platformsAll: "macOS, Windows et Linux",
                 platformsNoLinux: "macOS et Windows",
-                noEmailDesktop: "Ni courriel ni carte",
+                noEmailDesktop: "Aucun courriel ni carte de crédit requis",
                 noEmailPhone: "Aucun compte à créer"
             },
             pro: {
                 name: "Pro",
-                paidOnce: "PAYÉ UNE FOIS",
+                paidOnce: "PAIEMENT UNIQUE",
                 wasSr: "Avant ",
                 regular: "199 $",
                 regularSuffix: " prix régulier",
                 nowSr: "maintenant ",
                 price: "149 $",
-                priceSuffix: "CA, une fois",
-                founderLine: "Prix fondateur pour les 100 premiers acheteurs.",
-                after: "Ensuite, le prix régulier est de 199 $.",
+                priceSuffix: "CA, une seule fois",
+                founderLine: "Prix fondateur réservé aux 100 premiers acheteurs.",
+                after: "Le tarif passera ensuite au prix régulier de 199 $.",
                 features: [
                     "Reçus illimités et traitement par lots",
                     "Modèles d'IA locaux sur votre machine",
                     "Rapports PDF et CSV par projet",
-                    "2 appareils",
-                    "2 ans de mises à jour inclus; votre version fonctionne pour toujours ensuite"
+                    "Valide sur 2 appareils",
+                    "2 ans de mises à jour incluses (votre version reste fonctionnelle à vie par la suite)"
                 ],
-                upgrade: "Besoin de plus de 15 reçus par mois? C'est bon signe pour vos affaires.",
+                upgrade: "Plus de 15 reçus par mois? C'est signe que les affaires vont bien.",
                 buy: "Acheter Pro pour 149 $"
             },
-            shareText: "Pas les moyens? Vous pouvez quand même aider : parlez d'OCR Receipt à un pigiste que vous connaissez.",
-            shareButton: "Envoyer le lien à un pigiste",
+            shareText: "Budget serré? Vous pouvez quand même donner un coup de main : parlez d'OCR Receipt à un pigiste de votre réseau.",
+            shareButton: "Partager le lien avec un pigiste",
             shareCopied: "Lien copié. Merci de le faire circuler.",
             shareTitle: "OCR Receipt : un logiciel de reçus qu'on paie une seule fois",
-            fairUse: "On est tous des travailleurs autonomes ici : si l'argent est serré, prenez la version gratuite, et quand elle commence à vous rapporter, passer à Pro aide l'un des nôtres à grandir aussi.",
-            firmBefore: "Vous gérez un cabinet de tenue de livres? ",
-            firmLink: "Voir la licence Cabinet",
+            fairUse: "On est tous des travailleurs autonomes ici : si le budget est serré, utilisez la version gratuite. Le jour où elle vous fera gagner du temps et de l'argent, passer à Pro donnera un coup de pouce à l'un des nôtres.",
+            firmBefore: "Vous avez un cabinet de tenue de livres? ",
+            firmLink: "Découvrir la licence Cabinet",
             firmAfter: ".",
             cancelButton: "Vous cherchez le bouton d'annulation?",
             cancelReveal: "Il n'y en a pas. C'est à vous."
@@ -443,18 +445,18 @@ export const locales = {
             emailRequired: "Entrez votre adresse courriel, par exemple nom@exemple.com."
         },
         faq: {
-            title: "Les questions à poser à une entreprise d'une personne",
+            title: "Les vraies questions à poser à une entreprise solo",
             items: [
                 {
-                    q: "Qu'arrive-t-il si vous passez sous un autobus?",
-                    a: "L'application roule sur votre ordinateur et vos reçus sont des fichiers ordinaires, dans le dossier de votre choix. Votre licence s'active hors ligne et ne communique jamais avec un serveur. Si j'arrêtais de faire ocr-receipt demain, la version que vous possédez continuerait de fonctionner, et vos fichiers resteraient à vous."
+                    q: "Que se passe-t-il s'il vous arrive un pépin demain matin?",
+                    a: "L'application fonctionne directement sur votre ordinateur et vos reçus restent de simples fichiers rangés dans le dossier de votre choix. Votre licence s'active hors ligne et n'a jamais besoin de contacter un serveur. Si je devais arrêter le développement d'OCR Receipt demain matin, votre version continuerait de fonctionner normalement et vos fichiers resteraient entre vos mains."
                 },
                 {
-                    q: "Comment fonctionnent les mises à jour si je paie une seule fois?",
+                    q: "Comment fonctionnent les mises à jour avec un paiement unique?",
                     a: "Toutes les mises à jour publiées pendant vos 2 premières années sont incluses. Ensuite, votre version continue de fonctionner pour toujours. Si vous voulez les nouvelles versions, vous pouvez renouveler 2 autres années de mises à jour pour 79 $ CA. C'est facultatif, et personne ne vous facture automatiquement."
                 },
                 {
-                    q: "Comment une IA peut-elle rouler sur mon ordi?",
+                    q: "Comment une IA peut-elle fonctionner directement sur mon ordinateur?",
                     a: "Parce qu'elle est petite et qu'elle fait une seule chose. Les grands robots conversationnels savent un peu de tout et ont besoin d'un centre de données. Le modèle d'OCR Receipt compte environ un demi-milliard de paramètres, et il a seulement appris à extraire des champs comme le fournisseur, la date, le total et le numéro de facture. Ça tient sur un ordinateur ordinaire, ça fonctionne hors ligne, et rien ne sort de votre machine."
                 },
                 {
@@ -462,11 +464,11 @@ export const locales = {
                     a: "Nulle part. L'IA lit vos reçus sur votre propre machine. Il n'y a aucun compte à créer, rien à téléverser, et vos reçus n'entraînent l'IA de personne."
                 },
                 {
-                    q: "Et si Pro ne me convient pas?",
+                    q: "Et si la version Pro ne me convient pas?",
                     a: "Écrivez à <a href=\"mailto:support@ocrreceipt.com\">support@ocrreceipt.com</a> dans les 30 jours et je vous rembourse, sans poser de questions. Je lis chaque message moi-même."
                 },
                 {
-                    q: "Pour qui ce n'est pas fait?",
+                    q: "À qui cet outil ne s'adresse-t-il pas?",
                     a: "Les équipes qui ont besoin que tout le monde synchronise ses reçus dans le même espace infonuagique. OCR Receipt est fait pour une équipe d'une personne."
                 }
             ]
@@ -474,14 +476,14 @@ export const locales = {
         closing: {
             line1: "Vos outils vous appartiennent.",
             line2: "Votre entreprise aussi.",
-            subAll: "Servez-vous de l'ordi que vous avez déjà et faites-le travailler pour vous. Une seule licence pour macOS, Windows et Linux.",
-            subNoLinux: "Servez-vous de l'ordi que vous avez déjà et faites-le travailler pour vous. Une seule licence pour macOS et Windows.",
+            subAll: "Faites travailler l'ordinateur que vous possédez déjà. Une seule licence compatible avec macOS, Windows et Linux.",
+            subNoLinux: "Faites travailler l'ordinateur que vous possédez déjà. Une seule licence compatible avec macOS et Windows.",
             micro: "Aucun compte à créer. Passez à Pro quand vous voulez."
         },
         footer: {
-            madeIn: "Fait au Québec par un travailleur autonome, pour les travailleurs autonomes.",
+            madeIn: "Conçu au Québec par un travailleur autonome, pour les travailleurs autonomes.",
             madeInLang: "",
-            noPopup: "Pas de fenêtre surgissante ni d'infolettre. Bonne journée!",
+            noPopup: "Pas de fenêtre surgissante (pop-up) ni d'infolettre. Bonne journée!",
             linksLabel: "Pied de page",
             blog: "Blogue",
             blogHref: "/fr/blog"

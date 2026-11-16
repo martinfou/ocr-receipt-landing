@@ -372,7 +372,7 @@
     }
 
     /* Typography tokens */
-    .lp-display-hero { font-size: clamp(44px, 6vw, 84px); font-weight: 800; line-height: 0.98; letter-spacing: -0.035em; }
+    .lp-display-hero { font-size: clamp(44px, 5.6vw, 80px); font-weight: 800; line-height: 0.98; letter-spacing: -0.035em; }
     .lp-headline-cta { font-size: clamp(36px, 5vw, 64px); font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
     .lp-headline-section { font-size: clamp(32px, 4vw, 52px); font-weight: 800; line-height: 1.05; letter-spacing: -0.025em; }
     .lp-headline-section-sm { font-size: clamp(32px, 4vw, 48px); font-weight: 800; line-height: 1.05; letter-spacing: -0.025em; }

@@ -28,7 +28,7 @@ class LandingPagesTest extends TestCase
         $this->get('/fr')
             ->assertSee('<html lang="fr">', false)
             ->assertSee('id="app" data-lang="fr"', false)
-            ->assertSee('Vos reçus, votre ordi, votre logiciel.', false);
+            ->assertSee('Vos reçus, votre ordinateur, votre logiciel.', false);
     }
 
     public function test_both_landings_have_the_hreflang_pair(): void
