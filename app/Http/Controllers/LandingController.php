@@ -88,7 +88,7 @@ class LandingController extends Controller
                         'Accept' => 'application/vnd.github+json',
                         'User-Agent' => 'ocrreceipt-landing',
                     ])
-                    ->get('https://api.github.com/repos/martinfou/ocr-receipt/releases/latest');
+                    ->get('https://api.github.com/repos/martinfou/ocr-receipt-landing/releases/latest');
 
                 return $response->ok() ? $response->json() : null;
             } catch (\Throwable) {
