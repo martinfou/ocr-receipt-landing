@@ -3,6 +3,9 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\Http;
+
 class LandingController extends Controller
 {
     public function index()
@@ -36,41 +39,71 @@ class LandingController extends Controller
 
     public function download($platform)
     {
-        $valid = ['windows', 'macos', 'linux'];
-        if (!in_array($platform, $valid)) {
+        $assets = [
+            'windows' => '.exe',
+            'macos' => '.dmg',
+            'linux' => '.appimage',
+        ];
+        if (! isset($assets[$platform])) {
             abort(404);
         }
 
-        $files = [
-            'windows' => 'installers/OCR-Receipt-Setup.exe',
-            'macos' => 'installers/OCR-Receipt.dmg',
-            'linux' => 'installers/OCR-Receipt.AppImage',
-        ];
-
-        $path = storage_path('app/' . $files[$platform]);
-        if (!file_exists($path)) {
-            return redirect('/')->with('error', 'Installer not yet available for ' . $platform);
+        $url = $this->latestReleaseAsset($assets[$platform]);
+        if (! $url) {
+            abort(404);
         }
 
-        // Log download
-        $log = storage_path('app/downloads.json');
-        $logs = [];
-        if (file_exists($log)) {
-            $logs = json_decode(file_get_contents($log), true) ?? [];
+        // Log download (best effort, same format as before).
+        try {
+            $log = storage_path('app/downloads.json');
+            $logs = file_exists($log) ? (json_decode((string) file_get_contents($log), true) ?? []) : [];
+            $logs[] = [
+                'platform' => $platform,
+                'ip' => request()->ip(),
+                'referer' => request()->header('referer'),
+                'user_agent' => request()->header('user-agent'),
+                'timestamp' => now()->toIso8601String(),
+            ];
+            if (count($logs) > 10000) {
+                $logs = array_slice($logs, -10000);
+            }
+            file_put_contents($log, json_encode($logs, JSON_PRETTY_PRINT));
+        } catch (\Throwable) {
+            // A full or read-only disk must never block a download.
         }
-        $logs[] = [
-            'platform' => $platform,
-            'ip' => request()->ip(),
-            'referer' => request()->header('referer'),
-            'user_agent' => request()->header('user-agent'),
-            'timestamp' => now()->toIso8601String(),
-        ];
-        if (count($logs) > 10000) {
-            $logs = array_slice($logs, -10000);
-        }
-        file_put_contents($log, json_encode($logs, JSON_PRETTY_PRINT));
 
-        return response()->download($path);
+        return redirect()->away($url);
+    }
+
+    /**
+     * Browser download URL of the asset matching $suffix in the latest GitHub release.
+     * The installers live on GitHub Releases (unsigned builds), not on this server.
+     */
+    private function latestReleaseAsset(string $suffix): ?string
+    {
+        $release = Cache::remember('ocr_receipt_latest_release', now()->addMinutes(10), function (): ?array {
+            try {
+                $response = Http::timeout(5)
+                    ->withHeaders([
+                        'Accept' => 'application/vnd.github+json',
+                        'User-Agent' => 'ocrreceipt-landing',
+                    ])
+                    ->get('https://api.github.com/repos/martinfou/ocr-receipt/releases/latest');
+
+                return $response->ok() ? $response->json() : null;
+            } catch (\Throwable) {
+                return null;
+            }
+        });
+
+        foreach ($release['assets'] ?? [] as $asset) {
+            $name = strtolower((string) ($asset['name'] ?? ''));
+            if ($name !== '' && str_ends_with($name, $suffix) && ! empty($asset['browser_download_url'])) {
+                return (string) $asset['browser_download_url'];
+            }
+        }
+
+        return null;
     }
 
     public function stats()
