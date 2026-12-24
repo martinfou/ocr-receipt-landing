@@ -218,7 +218,7 @@ class LicenseController extends Controller
         return response()->json([
             'stripe_configured' => $this->isStripeConfigured(),
             'app' => 'OCR Receipt',
-            'version' => '1.0.0',
+            'version' => '1.1.0',
         ]);
     }
 
@@ -433,7 +433,7 @@ class LicenseController extends Controller
             $appUrl = $configuredUrl;
         }
 
-        $version = '1.0.0';
+        $version = '1.1.0';
         $platformFiles = [
             'macos' => "OCR-Receipt-{$version}.dmg",
             'windows' => "OCR-Receipt-{$version}-Setup.exe",

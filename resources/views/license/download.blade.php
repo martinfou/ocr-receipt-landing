@@ -303,36 +303,36 @@
                 <!-- macOS -->
                 <li id="card-mac">
                     <div>
-                        <div class="name">OCR-Receipt-1.0.0.dmg</div>
+                        <div class="name">OCR-Receipt-1.1.0.dmg</div>
                         <span class="platform-details">
                             <span class="platform-tag">macOS (Intel & M1/M2/M3)</span>
                         </span>
                     </div>
-                    <a href="{{ route('license.serve', ['filename' => 'OCR-Receipt-1.0.0.dmg']) }}?email={{ urlencode($email) }}&license_key={{ urlencode($license_key) }}" class="btn">
+                    <a href="{{ route('license.serve', ['filename' => 'OCR-Receipt-1.1.0.dmg']) }}?email={{ urlencode($email) }}&license_key={{ urlencode($license_key) }}" class="btn">
                         Télécharger
                     </a>
                 </li>
                 <!-- Windows -->
                 <li id="card-win">
                     <div>
-                        <div class="name">OCR-Receipt-1.0.0-Setup.exe</div>
+                        <div class="name">OCR-Receipt-1.1.0-Setup.exe</div>
                         <span class="platform-details">
                             <span class="platform-tag">Windows (10 / 11)</span>
                         </span>
                     </div>
-                    <a href="{{ route('license.serve', ['filename' => 'OCR-Receipt-1.0.0-Setup.exe']) }}?email={{ urlencode($email) }}&license_key={{ urlencode($license_key) }}" class="btn">
+                    <a href="{{ route('license.serve', ['filename' => 'OCR-Receipt-1.1.0-Setup.exe']) }}?email={{ urlencode($email) }}&license_key={{ urlencode($license_key) }}" class="btn">
                         Télécharger
                     </a>
                 </li>
                 <!-- Linux -->
                 <li id="card-linux">
                     <div>
-                        <div class="name">OCR-Receipt-1.0.0-linux.tar.gz</div>
+                        <div class="name">OCR-Receipt-1.1.0-linux.tar.gz</div>
                         <span class="platform-details">
                             <span class="platform-tag">Linux (tar.gz release)</span>
                         </span>
                     </div>
-                    <a href="{{ route('license.serve', ['filename' => 'OCR-Receipt-1.0.0-linux.tar.gz']) }}?email={{ urlencode($email) }}&license_key={{ urlencode($license_key) }}" class="btn">
+                    <a href="{{ route('license.serve', ['filename' => 'OCR-Receipt-1.1.0-linux.tar.gz']) }}?email={{ urlencode($email) }}&license_key={{ urlencode($license_key) }}" class="btn">
                         Télécharger
                     </a>
                 </li>
