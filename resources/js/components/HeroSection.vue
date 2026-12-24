@@ -1,9 +1,9 @@
 <template>
     <section class="bg-lp-surface" aria-labelledby="hero-title">
         <div class="lp-wrap pt-[72px] pb-[56px] flex flex-col desk:flex-row gap-14 desk:items-center">
-            <div class="min-w-0 desk:flex-[1_1_520px] flex flex-col gap-6">
+            <div class="min-w-0 desk:flex-[2_1_520px] flex flex-col gap-6">
                 <p class="lp-kicker text-ink-muted">{{ $t('hero.kicker') }}</p>
-                <h1 id="hero-title" class="lp-display-hero text-ink">{{ $t('hero.titleLine1') }}<br>{{ $t('hero.titleLine2') }}</h1>
+                <h1 id="hero-title" class="lp-display-hero text-ink">{{ $t('hero.titleLine1') }}<br>{{ $t('hero.titleLine2') }}<br>{{ $t('hero.titleLine3') }}</h1>
                 <p class="lp-lede text-ink-body max-w-[34ch]">{{ $t('hero.pitch') }}</p>
 
                 <div class="flex flex-wrap gap-3 items-center">
@@ -51,7 +51,7 @@
             </div>
 
             <!-- Receipt statement: decorative; the sr-only figcaption is the only text alternative. -->
-            <figure class="relative min-w-0 desk:flex-[1_1_400px] m-0 flex justify-center pb-6 desk:pt-24">
+            <figure class="relative min-w-0 desk:flex-[1_1_380px] m-0 flex justify-center pb-6 desk:pt-24">
                 <!-- Desktop seal: above the receipt, overlapping its top edge a little. -->
                 <div class="hidden desk:block absolute top-0 -left-10 z-10">
                     <LocalAiSeal />

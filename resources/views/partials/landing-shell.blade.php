@@ -79,9 +79,9 @@
 <body>
     <noscript>
         <div class="lp" style="max-width:1200px;margin:0 auto;padding:48px 24px;display:flex;flex-direction:column;gap:20px">
-            <p class="lp-display-hero">{{ $isFr ? 'Vos reçus, votre ordi, votre logiciel.' : 'Your receipts, your computer, your software.' }}</p>
+            <p class="lp-display-hero">{{ $isFr ? 'Vos reçus, votre ordinateur, votre logiciel.' : 'Your receipts, your computer, your software.' }}</p>
             <p class="lp-lede">{{ $isFr
-                ? 'Gratuit pour toujours, pas un essai. Aucun compte requis. Pro : 149 $ CA, une seule fois, pour les 100 premiers acheteurs.'
+                ? 'Gratuit pour toujours, pas un essai. Aucun compte requis. Pro : 149 $ CA (paiement unique) pour les 100 premiers acheteurs.'
                 : 'Free forever, not a trial. No account needed. Pro: $149 CAD, once, for the first 100 buyers.' }}</p>
             <ul aria-label="{{ $isFr ? 'Télécharger' : 'Download' }}" style="display:flex;flex-wrap:wrap;gap:16px;margin:0;padding:0;list-style:none">
                 <li><a href="/dl/macos" class="lp-label">{{ $isFr ? 'Télécharger pour macOS (.dmg)' : 'Download for macOS (.dmg)' }}</a></li>

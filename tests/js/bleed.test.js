@@ -38,7 +38,7 @@ test('visible verdict, $30 x 5 years, EN', () => {
 });
 
 test('visible verdict, $30 x 5 years, FR', () => {
-    assert.equal(visibleVerdict('fr', 30, 5), 'Vous gardez 1 601 $. Pro est rentabilisé au mois 7.');
+    assert.equal(visibleVerdict('fr', 30, 5), 'Vous économisez 1 601 $. Pro est rentabilisé dès le 7e mois.');
 });
 
 test('French money uses a no-break space as group separator and before $', () => {
