@@ -48,11 +48,17 @@ jobs:
 
       - name: Deploy via SSH
         uses: appleboy/ssh-action@v1
+        env:
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          STRIPE_PUBLISHABLE_KEY: ${{ secrets.STRIPE_PUBLISHABLE_KEY }}
+          STRIPE_WEBHOOK_SECRET: ${{ secrets.STRIPE_WEBHOOK_SECRET }}
+          LICENSE_HMAC_SECRET: ${{ secrets.LICENSE_HMAC_SECRET }}
         with:
           host: ocrreceipt.com
           username: ocrreceipt
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: 22
+          envs: STRIPE_SECRET_KEY,STRIPE_PUBLISHABLE_KEY,STRIPE_WEBHOOK_SECRET,LICENSE_HMAC_SECRET
           script: |
             set -e
             
@@ -79,6 +85,12 @@ jobs:
 
             # Copy .env.example to .env if not exists
             [ -f .env ] || cp .env.example .env
+
+            # Inject secrets from GitHub into .env (empty secret = no-op)
+            for KEY in STRIPE_SECRET_KEY STRIPE_PUBLISHABLE_KEY STRIPE_WEBHOOK_SECRET LICENSE_HMAC_SECRET; do
+              VAL=$(eval echo "\$$KEY")
+              /usr/local/php84/bin/php scripts/set-env.php "$KEY" "$VAL"
+            done
 
             # Install composer locally if not available
             command -v composer >/dev/null 2>&1 || \
